@@ -1,0 +1,13 @@
+date,brand,store,channel,order_id,gross_value,service_fee,customers
+2026-07-31,Aurora,Aurora Centro,salao,A-1001,"R$ 1.250,00","125,00",20
+2026-07-31,Aurora,Aurora Centro,salao,A-1002,"980,50","98,05",15
+2026-07-31,Aurora,Aurora Centro,delivery,A-1003,"640,00","0,00",8
+2026-07-31,Aurora,Aurora Jardins,salao,A-1004,"1.100,00","110,00",18
+2026-07-31,Aurora,Aurora Jardins,delivery,A-1005,"520,90","0,00",7
+2026-07-31,Aurora,Aurora Park,salao,A-1006,"890,00","89,00",14
+2026-07-31,Aurora,Aurora Park,delivery,A-1007,"430,00","0,00",6
+2026-07-31,Vega,Vega Praia,salao,V-2001,"2.100,00","210,00",30
+2026-07-31,Vega,Vega Praia,delivery,V-2002,"780,00","0,00",10
+2026-07-31,Vega,Vega Shopping,salao,V-2003,"1.560,00","156,00",22
+2026-07-31,Vega,Vega Shopping,delivery,V-2004,"610,00","0,00",9
+2026-07-31,Aurora,Aurora TESTE,salao,A-9999,"9.999,00","0,00",99

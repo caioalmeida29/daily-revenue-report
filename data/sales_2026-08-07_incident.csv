@@ -1,0 +1,7 @@
+date,brand,store,channel,order_id,gross_value,service_fee,customers
+2026-08-07,,Aurora Nova,salao,A-5001,"180,00","18,00",3
+2026-08-07,,Aurora Nova,delivery,A-5002,"90,00","0,00",1
+2026-08-07,Vega,Vega Praia,salao,V-6001,"2.050,00","205,00",29
+2026-08-07,Vega,Vega Praia,delivery,V-6002,"760,00","0,00",10
+2026-08-07,Vega,Vega Shopping,salao,V-6003,"1.520,00","152,00",21
+2026-08-07,Vega,Vega Shopping,delivery,V-6004,"590,00","0,00",9
