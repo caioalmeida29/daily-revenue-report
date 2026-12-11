@@ -1,5 +1,7 @@
 # Relatório diário de faturamento, com guardrails de confiabilidade
 
+[![testes](https://github.com/caioalmeida29/daily-revenue-report/actions/workflows/testes.yml/badge.svg)](https://github.com/caioalmeida29/daily-revenue-report/actions/workflows/testes.yml)
+
 Um relatório automático de faturamento diário por marca, e os mecanismos que
 garantem que o número está certo antes de ser enviado. Reconstrução
 demonstrativa de uma solução real de operações, com dados fictícios.
